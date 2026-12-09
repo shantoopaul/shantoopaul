@@ -133,7 +133,7 @@ def banner_with_avatar(svg, img):
     import base64
     mime = "image/png" if img[:8] == b"\x89PNG\r\n\x1a\n" else "image/jpeg"
     b64 = base64.b64encode(img).decode()
-    cx, cy, r = 710, 80, 52
+    cx, cy, r = 710, 80, 60
     inject = (
         f'  <defs><clipPath id="avatar-clip"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath></defs>\n'
         f'  <g class="subtitle">\n'
@@ -141,7 +141,6 @@ def banner_with_avatar(svg, img):
         f'    <image href="data:{mime};base64,{b64}" x="{cx-r}" y="{cy-r}" width="{2*r}" height="{2*r}"'
         f' clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>\n'
         f'    <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#b6a891" stroke-width="2" opacity="0.9"/>\n'
-        f'    <circle cx="{cx}" cy="{cy}" r="{r+5}" fill="none" stroke="#b6a891" stroke-width="0.75" opacity="0.35"/>\n'
         f'  </g>\n</svg>'
     )
     return svg.replace("</svg>", inject)
