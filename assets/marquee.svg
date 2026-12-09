@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="60"
+     viewBox="0 0 800 60" role="img" aria-label="Tech stack marquee">
+  <defs>
+    <linearGradient id="mqBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#0b0f14"/>
+      <stop offset="100%" stop-color="#151c25"/>
+    </linearGradient>
+    <clipPath id="mqClip">
+      <rect width="800" height="60" rx="10"/>
+    </clipPath>
+    <style>
+      @keyframes mqScroll {
+        0%   { transform: translateX(0px); }
+        100% { transform: translateX(-1698px); }
+      }
+      .mq-track {
+        animation: mqScroll 35s linear infinite;
+        will-change: transform;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="60" rx="10" fill="url(#mqBg)"/>
+  <rect width="800" height="60" rx="10" fill="none"
+        stroke="#2b303a" stroke-width="1" opacity="0.5"/>
+
+  <!-- Scrolling track (clipped) -->
+  <g clip-path="url(#mqClip)">
+    <g class="mq-track">
+      <rect x="0" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="49" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">TypeScript</text>
+<rect x="108" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="139" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
+<rect x="181" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="219" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Next.js</text>
+<rect x="268" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="306" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
+<rect x="355" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="393" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Express</text>
+<rect x="442" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="477" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Prisma</text>
+<rect x="522" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="571" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">PostgreSQL</text>
+<rect x="630" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="668" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
+<rect x="717" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="748" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redis</text>
+<rect x="790" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="825" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="870" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="919" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Kubernetes</text>
+<rect x="978" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1016" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">GraphQL</text>
+<rect x="1065" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1107" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
+<rect x="1159" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1201" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
+<rect x="1253" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1295" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Firebase</text>
+<rect x="1347" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1382" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Stripe</text>
+<rect x="1427" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1458" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redux</text>
+<rect x="1500" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1524" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Zod</text>
+<rect x="1559" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1594" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Vercel</text>
+<rect x="1639" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1663" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
+<rect x="1698" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1747" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">TypeScript</text>
+<rect x="1806" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1837" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
+<rect x="1879" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1917" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Next.js</text>
+<rect x="1966" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2004" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
+<rect x="2053" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2091" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Express</text>
+<rect x="2140" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2175" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Prisma</text>
+<rect x="2220" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2269" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">PostgreSQL</text>
+<rect x="2328" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2366" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
+<rect x="2415" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2446" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redis</text>
+<rect x="2488" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2523" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="2568" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2617" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Kubernetes</text>
+<rect x="2676" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2714" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">GraphQL</text>
+<rect x="2763" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2805" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
+<rect x="2857" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2899" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
+<rect x="2951" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2993" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Firebase</text>
+<rect x="3045" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3080" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Stripe</text>
+<rect x="3125" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3156" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redux</text>
+<rect x="3198" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3222" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Zod</text>
+<rect x="3257" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3292" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Vercel</text>
+<rect x="3337" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3361" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
+      <rect x="1698" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1747" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">TypeScript</text>
+<rect x="1806" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1837" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
+<rect x="1879" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="1917" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Next.js</text>
+<rect x="1966" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2004" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
+<rect x="2053" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2091" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Express</text>
+<rect x="2140" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2175" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Prisma</text>
+<rect x="2220" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2269" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">PostgreSQL</text>
+<rect x="2328" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2366" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
+<rect x="2415" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2446" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redis</text>
+<rect x="2488" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2523" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="2568" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2617" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Kubernetes</text>
+<rect x="2676" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2714" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">GraphQL</text>
+<rect x="2763" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2805" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
+<rect x="2857" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2899" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
+<rect x="2951" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="2993" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Firebase</text>
+<rect x="3045" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3080" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Stripe</text>
+<rect x="3125" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3156" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redux</text>
+<rect x="3198" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3222" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Zod</text>
+<rect x="3257" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3292" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Vercel</text>
+<rect x="3337" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3361" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
+<rect x="3396" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3445" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">TypeScript</text>
+<rect x="3504" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3535" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">React</text>
+<rect x="3577" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3615" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Next.js</text>
+<rect x="3664" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3702" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Node.js</text>
+<rect x="3751" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3789" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Express</text>
+<rect x="3838" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3873" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Prisma</text>
+<rect x="3918" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="3967" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">PostgreSQL</text>
+<rect x="4026" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4064" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">MongoDB</text>
+<rect x="4113" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4144" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redis</text>
+<rect x="4186" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4221" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Docker</text>
+<rect x="4266" y="16" width="98" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4315" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Kubernetes</text>
+<rect x="4374" y="16" width="77" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4412" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">GraphQL</text>
+<rect x="4461" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4503" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Tailwind</text>
+<rect x="4555" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4597" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Supabase</text>
+<rect x="4649" y="16" width="84" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4691" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Firebase</text>
+<rect x="4743" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4778" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Stripe</text>
+<rect x="4823" y="16" width="63" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4854" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Redux</text>
+<rect x="4896" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4920" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Zod</text>
+<rect x="4955" y="16" width="70" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="4990" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Vercel</text>
+<rect x="5035" y="16" width="49" height="28" rx="14" fill="rgba(182,168,145,0.15)" stroke="rgba(182,168,145,0.45)" stroke-width="1"/>
+<text x="5059" y="35" font-family="Consolas, monospace" font-size="12" fill="#eceff4" text-anchor="middle" dominant-baseline="auto" font-weight="500">Git</text>
+    </g>
+  </g>
+</svg>
