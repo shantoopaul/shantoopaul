@@ -1,0 +1,95 @@
+#!/usr/bin/env python3
+"""Generate Shanto's profile art — GodProfile (MIT, pinned) + live GitHub/WakaTime data.
+Stdlib only. Runs inside GitHub Actions; outputs to assets/."""
+import os, sys, json, time, pathlib, urllib.request
+
+USERNAME = "shantoopaul"
+THEME    = "luxury-glass"          # luxury-glass | terminal-hacker | minimalist | cyberpunk
+PIN      = "fbc8b8f"               # GodProfile commit — pinned so upstream changes can't break this
+ROOT     = pathlib.Path(__file__).resolve().parent
+VENDOR   = ROOT / "_vendor" / "godprofile"
+ASSETS   = ROOT.parent.parent / "assets"
+
+NAME     = "SHANTO PAUL"
+TAGLINE  = "FULL-STACK DEVELOPER - REACT / NEXT.JS / NODE"
+TERMINAL = [
+    "$ whoami",
+    "shanto paul :: full-stack developer @ dhaka, bd",
+    "$ cat stack.txt",
+    "typescript | react | next.js | node | express",
+    "postgresql | mongodb | prisma | redis | docker",
+    "$ ./current_status --now",
+    "shipping CourseMaster + grinding Helsinki MOOCs",
+    "$ echo 'open to collabs & interesting problems'",
+]
+STACK = {
+    "Frontend": ["React", "Next.js", "TypeScript", "Tailwind", "Redux", "Zod"],
+    "Backend":  ["Node.js", "Express", "GraphQL", "Prisma", "Stripe"],
+    "Data":     ["PostgreSQL", "MongoDB", "Redis", "Supabase", "Firebase"],
+    "DevOps":   ["Docker", "Kubernetes", "Vercel", "Git"],
+}
+MARQUEE = ["TypeScript","React","Next.js","Node.js","Express","Prisma","PostgreSQL","MongoDB","Redis","Docker","Kubernetes","GraphQL","Tailwind","Supabase","Firebase","Stripe","Redux","Zod","Vercel","Git"]
+
+FILES = ["core/terminal_emulator.py","core/neural_bezier_engine.py","core/icon_marquee.py",
+         "core/animated_banner.py","core/github_trophies.py","core/wakatime_metrics.py","resources.py"]
+
+def ensure_vendor():
+    base = f"https://raw.githubusercontent.com/Luc0-0/GodProfile/{PIN}/src/godprofile_mcp/"
+    (VENDOR / "core").mkdir(parents=True, exist_ok=True)
+    (VENDOR / "__init__.py").write_text("")
+    (VENDOR / "core" / "__init__.py").write_text("")
+    for f in FILES:
+        p = VENDOR / f
+        if p.exists() and p.stat().st_size > 400: continue
+        for attempt in range(5):
+            try:
+                req = urllib.request.Request(base + f, headers={"User-Agent": "profile-art-bot"})
+                src = urllib.request.urlopen(req, timeout=15).read().decode()
+                if f == "resources.py":
+                    src = src.replace("from .server import mcp", "").replace('@mcp.resource("theme://{name}")', "")
+                p.write_text(src)
+                break
+            except Exception:
+                time.sleep(2)
+        else:
+            raise SystemExit(f"could not fetch {f}")
+
+def api(url, token):
+    headers = {"User-Agent": "profile-art-bot", "Accept": "application/vnd.github+json"}
+    if token: headers["Authorization"] = f"Bearer {token}"
+    try:
+        return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=20).read())
+    except Exception:
+        return {}
+
+def github_stats(token):
+    user  = api(f"https://api.github.com/users/{USERNAME}", token)
+    repos = api(f"https://api.github.com/users/{USERNAME}/repos?per_page=100", token)
+    stars = sum(r.get("stargazers_count", 0) for r in repos) if isinstance(repos, list) else 0
+    prs    = api(f"https://api.github.com/search/issues?q=author:{USERNAME}+type:pr", token).get("total_count", 0)
+    issues = api(f"https://api.github.com/search/issues?q=author:{USERNAME}+type:issue", token).get("total_count", 0)
+    commits= api(f"https://api.github.com/search/commits?q=author:{USERNAME}", token).get("total_count", 0)
+    return {"stars": stars, "commits": commits, "prs": prs, "issues": issues,
+            "repos": user.get("public_repos", 0), "followers": user.get("followers", 0)}
+
+def main():
+    ensure_vendor()
+    sys.path.insert(0, str(VENDOR.parent))
+    from godprofile.core import terminal_emulator, neural_bezier_engine, icon_marquee, animated_banner, github_trophies, wakatime_metrics
+    ASSETS.mkdir(exist_ok=True)
+    token = os.environ.get("GITHUB_TOKEN", "")
+    wk    = os.environ.get("WAKATIME_API_KEY", "")
+
+    (ASSETS / "banner.svg").write_text(animated_banner.generate_banner(NAME, TAGLINE, THEME))
+    (ASSETS / "terminal.svg").write_text(terminal_emulator.create_typing_svg(TERMINAL, THEME).replace(">terminal</text>", ">shanto@dhaka: ~</text>"))
+    (ASSETS / "stack-map.svg").write_text(neural_bezier_engine.generate_map(STACK, THEME))
+    (ASSETS / "marquee.svg").write_text(icon_marquee.build_marquee(MARQUEE, THEME, speed=35))
+    (ASSETS / "trophies.svg").write_text(github_trophies.generate_trophy_case(USERNAME, THEME, github_stats(token)))
+    if wk:
+        (ASSETS / "wakatime.svg").write_text(wakatime_metrics.fetch_wakatime_stats(wk, THEME))
+    else:
+        (ASSETS / "wakatime.svg").write_text(wakatime_metrics._error_card(THEME, "WakaTime", "add WAKATIME_API_KEY secret to go live"))
+    print("generated:", sorted(p.name for p in ASSETS.glob("*.svg")))
+
+if __name__ == "__main__":
+    main()
