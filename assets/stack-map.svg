@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="260" viewBox="0 0 800 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="388" viewBox="0 0 800 388">
   <defs>
     <linearGradient id="nbg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0f14"/>
@@ -14,389 +14,389 @@
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect width="800" height="260" fill="url(#nbg)" rx="12"/>
-  <path d="M160 37 C213 37,267 43,320 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 37 C213 37,267 86,320 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 37 C213 37,267 130,320 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 37 C213 37,267 173,320 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 37 C213 37,267 216,320 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 74 C213 74,267 43,320 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 74 C213 74,267 86,320 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 74 C213 74,267 130,320 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 74 C213 74,267 173,320 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 74 C213 74,267 216,320 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 111 C213 111,267 43,320 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 111 C213 111,267 86,320 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 111 C213 111,267 130,320 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 111 C213 111,267 173,320 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 111 C213 111,267 216,320 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 148 C213 148,267 43,320 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 148 C213 148,267 86,320 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 148 C213 148,267 130,320 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 148 C213 148,267 173,320 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 148 C213 148,267 216,320 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 185 C213 185,267 43,320 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 185 C213 185,267 86,320 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 185 C213 185,267 130,320 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 185 C213 185,267 173,320 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 185 C213 185,267 216,320 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 222 C213 222,267 43,320 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 222 C213 222,267 86,320 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 222 C213 222,267 130,320 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 222 C213 222,267 173,320 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M160 222 C213 222,267 216,320 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 43 C373 43,427 43,480 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 43 C373 43,427 86,480 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 43 C373 43,427 130,480 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 43 C373 43,427 173,480 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 43 C373 43,427 216,480 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 86 C373 86,427 43,480 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 86 C373 86,427 86,480 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 86 C373 86,427 130,480 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 86 C373 86,427 173,480 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 86 C373 86,427 216,480 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 130 C373 130,427 43,480 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 130 C373 130,427 86,480 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 130 C373 130,427 130,480 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 130 C373 130,427 173,480 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 130 C373 130,427 216,480 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 173 C373 173,427 43,480 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 173 C373 173,427 86,480 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 173 C373 173,427 130,480 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 173 C373 173,427 173,480 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 173 C373 173,427 216,480 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 216 C373 216,427 43,480 43" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 216 C373 216,427 86,480 86" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 216 C373 216,427 130,480 130" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 216 C373 216,427 173,480 173" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M320 216 C373 216,427 216,480 216" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 43 C533 43,587 52,640 52" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 43 C533 43,587 104,640 104" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 43 C533 43,587 156,640 156" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 43 C533 43,587 208,640 208" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 86 C533 86,587 52,640 52" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 86 C533 86,587 104,640 104" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 86 C533 86,587 156,640 156" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 86 C533 86,587 208,640 208" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 130 C533 130,587 52,640 52" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 130 C533 130,587 104,640 104" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 130 C533 130,587 156,640 156" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 130 C533 130,587 208,640 208" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 173 C533 173,587 52,640 52" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 173 C533 173,587 104,640 104" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 173 C533 173,587 156,640 156" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 173 C533 173,587 208,640 208" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 216 C533 216,587 52,640 52" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 216 C533 216,587 104,640 104" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 216 C533 216,587 156,640 156" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
-  <path d="M480 216 C533 216,587 208,640 208" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <rect width="800" height="388" fill="url(#nbg)" rx="12"/>
+  <path d="M160 52 C213 52,267 81,320 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 52 C213 52,267 139,320 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 52 C213 52,267 197,320 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 52 C213 52,267 255,320 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 52 C213 52,267 313,320 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 110 C213 110,267 81,320 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 110 C213 110,267 139,320 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 110 C213 110,267 197,320 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 110 C213 110,267 255,320 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 110 C213 110,267 313,320 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 168 C213 168,267 81,320 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 168 C213 168,267 139,320 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 168 C213 168,267 197,320 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 168 C213 168,267 255,320 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 168 C213 168,267 313,320 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 226 C213 226,267 81,320 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 226 C213 226,267 139,320 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 226 C213 226,267 197,320 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 226 C213 226,267 255,320 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 226 C213 226,267 313,320 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 284 C213 284,267 81,320 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 284 C213 284,267 139,320 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 284 C213 284,267 197,320 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 284 C213 284,267 255,320 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 284 C213 284,267 313,320 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 342 C213 342,267 81,320 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 342 C213 342,267 139,320 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 342 C213 342,267 197,320 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 342 C213 342,267 255,320 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M160 342 C213 342,267 313,320 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 81 C373 81,427 81,480 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 81 C373 81,427 139,480 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 81 C373 81,427 197,480 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 81 C373 81,427 255,480 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 81 C373 81,427 313,480 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 139 C373 139,427 81,480 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 139 C373 139,427 139,480 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 139 C373 139,427 197,480 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 139 C373 139,427 255,480 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 139 C373 139,427 313,480 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 197 C373 197,427 81,480 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 197 C373 197,427 139,480 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 197 C373 197,427 197,480 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 197 C373 197,427 255,480 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 197 C373 197,427 313,480 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 255 C373 255,427 81,480 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 255 C373 255,427 139,480 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 255 C373 255,427 197,480 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 255 C373 255,427 255,480 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 255 C373 255,427 313,480 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 313 C373 313,427 81,480 81" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 313 C373 313,427 139,480 139" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 313 C373 313,427 197,480 197" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 313 C373 313,427 255,480 255" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M320 313 C373 313,427 313,480 313" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 81 C533 81,587 110,640 110" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 81 C533 81,587 168,640 168" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 81 C533 81,587 226,640 226" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 81 C533 81,587 284,640 284" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 139 C533 139,587 110,640 110" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 139 C533 139,587 168,640 168" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 139 C533 139,587 226,640 226" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 139 C533 139,587 284,640 284" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 197 C533 197,587 110,640 110" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 197 C533 197,587 168,640 168" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 197 C533 197,587 226,640 226" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 197 C533 197,587 284,640 284" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 255 C533 255,587 110,640 110" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 255 C533 255,587 168,640 168" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 255 C533 255,587 226,640 226" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 255 C533 255,587 284,640 284" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 313 C533 313,587 110,640 110" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 313 C533 313,587 168,640 168" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 313 C533 313,587 226,640 226" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
+  <path d="M480 313 C533 313,587 284,640 284" fill="none" stroke="#b6a891" stroke-width="1" opacity="0.2"/>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 37 C213 37,267 43,320 43"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 52 C213 52,267 81,320 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 37 C213 37,267 86,320 86"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 52 C213 52,267 139,320 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 37 C213 37,267 130,320 130"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 52 C213 52,267 197,320 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 37 C213 37,267 173,320 173"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 52 C213 52,267 255,320 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 37 C213 37,267 216,320 216"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 52 C213 52,267 313,320 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 74 C213 74,267 43,320 43"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 110 C213 110,267 81,320 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 74 C213 74,267 86,320 86"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 110 C213 110,267 139,320 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 74 C213 74,267 130,320 130"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 110 C213 110,267 197,320 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 74 C213 74,267 173,320 173"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 110 C213 110,267 255,320 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 74 C213 74,267 216,320 216"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 110 C213 110,267 313,320 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 111 C213 111,267 43,320 43"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 168 C213 168,267 81,320 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 111 C213 111,267 86,320 86"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 168 C213 168,267 139,320 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 111 C213 111,267 130,320 130"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 168 C213 168,267 197,320 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 111 C213 111,267 173,320 173"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 168 C213 168,267 255,320 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 111 C213 111,267 216,320 216"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 168 C213 168,267 313,320 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 148 C213 148,267 43,320 43"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 226 C213 226,267 81,320 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 148 C213 148,267 86,320 86"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 226 C213 226,267 139,320 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 148 C213 148,267 130,320 130"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 226 C213 226,267 197,320 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 148 C213 148,267 173,320 173"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 226 C213 226,267 255,320 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 148 C213 148,267 216,320 216"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 226 C213 226,267 313,320 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 185 C213 185,267 43,320 43"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 284 C213 284,267 81,320 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 185 C213 185,267 86,320 86"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 284 C213 284,267 139,320 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 185 C213 185,267 130,320 130"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 284 C213 284,267 197,320 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 185 C213 185,267 173,320 173"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 284 C213 284,267 255,320 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 185 C213 185,267 216,320 216"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 284 C213 284,267 313,320 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 222 C213 222,267 43,320 43"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 342 C213 342,267 81,320 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 222 C213 222,267 86,320 86"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 342 C213 342,267 139,320 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 222 C213 222,267 130,320 130"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M160 342 C213 342,267 197,320 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 222 C213 222,267 173,320 173"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M160 342 C213 342,267 255,320 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 222 C213 222,267 216,320 216"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M160 342 C213 342,267 313,320 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 43 C373 43,427 43,480 43"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 81 C373 81,427 81,480 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 43 C373 43,427 86,480 86"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 81 C373 81,427 139,480 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 43 C373 43,427 130,480 130"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 81 C373 81,427 197,480 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 43 C373 43,427 173,480 173"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 81 C373 81,427 255,480 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 43 C373 43,427 216,480 216"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 81 C373 81,427 313,480 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 86 C373 86,427 43,480 43"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 139 C373 139,427 81,480 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 86 C373 86,427 86,480 86"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 139 C373 139,427 139,480 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 86 C373 86,427 130,480 130"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 139 C373 139,427 197,480 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 86 C373 86,427 173,480 173"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 139 C373 139,427 255,480 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 86 C373 86,427 216,480 216"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 139 C373 139,427 313,480 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 130 C373 130,427 43,480 43"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 197 C373 197,427 81,480 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 130 C373 130,427 86,480 86"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 197 C373 197,427 139,480 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 130 C373 130,427 130,480 130"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 197 C373 197,427 197,480 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 130 C373 130,427 173,480 173"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 197 C373 197,427 255,480 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 130 C373 130,427 216,480 216"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 197 C373 197,427 313,480 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 173 C373 173,427 43,480 43"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 255 C373 255,427 81,480 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 173 C373 173,427 86,480 86"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 255 C373 255,427 139,480 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 173 C373 173,427 130,480 130"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 255 C373 255,427 197,480 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 173 C373 173,427 173,480 173"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 255 C373 255,427 255,480 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 173 C373 173,427 216,480 216"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 255 C373 255,427 313,480 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 216 C373 216,427 43,480 43"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 313 C373 313,427 81,480 81"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 216 C373 216,427 86,480 86"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 313 C373 313,427 139,480 139"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 216 C373 216,427 130,480 130"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M320 313 C373 313,427 197,480 197"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 216 C373 216,427 173,480 173"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M320 313 C373 313,427 255,480 255"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 216 C373 216,427 216,480 216"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M320 313 C373 313,427 313,480 313"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 43 C533 43,587 52,640 52"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 81 C533 81,587 110,640 110"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 43 C533 43,587 104,640 104"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 81 C533 81,587 168,640 168"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 43 C533 43,587 156,640 156"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 81 C533 81,587 226,640 226"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 43 C533 43,587 208,640 208"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 81 C533 81,587 284,640 284"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 86 C533 86,587 52,640 52"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 139 C533 139,587 110,640 110"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 86 C533 86,587 104,640 104"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 139 C533 139,587 168,640 168"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 86 C533 86,587 156,640 156"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 139 C533 139,587 226,640 226"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 86 C533 86,587 208,640 208"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 139 C533 139,587 284,640 284"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 130 C533 130,587 52,640 52"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 197 C533 197,587 110,640 110"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 130 C533 130,587 104,640 104"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 197 C533 197,587 168,640 168"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 130 C533 130,587 156,640 156"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 197 C533 197,587 226,640 226"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 130 C533 130,587 208,640 208"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 197 C533 197,587 284,640 284"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 173 C533 173,587 52,640 52"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 255 C533 255,587 110,640 110"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 173 C533 173,587 104,640 104"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 255 C533 255,587 168,640 168"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 173 C533 173,587 156,640 156"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 255 C533 255,587 226,640 226"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 173 C533 173,587 208,640 208"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 255 C533 255,587 284,640 284"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 216 C533 216,587 52,640 52"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 313 C533 313,587 110,640 110"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 216 C533 216,587 104,640 104"/>
+    <animateMotion dur="2.5s" repeatCount="indefinite" path="M480 313 C533 313,587 168,640 168"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 216 C533 216,587 156,640 156"/>
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M480 313 C533 313,587 226,640 226"/>
   </circle>
   <circle r="2.5" fill="#b6a891" opacity="0.9" filter="url(#glow)">
-    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 216 C533 216,587 208,640 208"/>
+    <animateMotion dur="3.9s" repeatCount="indefinite" path="M480 313 C533 313,587 284,640 284"/>
   </circle>
   <text x="160" y="18" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#b6a891" opacity="0.7" font-weight="bold" letter-spacing="2">FRONTEND</text>
-  <circle cx="160" cy="37" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="160" cy="37" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="160" cy="37" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="160" y="65" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">React</text>
-  <circle cx="160" cy="74" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="160" cy="74" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="160" cy="74" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="160" y="102" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Next.js</text>
-  <circle cx="160" cy="111" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="160" cy="111" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="160" cy="111" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="160" y="139" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">TypeScript</text>
-  <circle cx="160" cy="148" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="160" cy="148" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="160" cy="148" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="160" y="176" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Tailwind</text>
-  <circle cx="160" cy="185" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="160" cy="185" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="160" cy="185" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="160" y="213" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Redux</text>
-  <circle cx="160" cy="222" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="160" cy="222" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="160" cy="222" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="160" y="250" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Zod</text>
+  <circle cx="160" cy="52" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="160" cy="52" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="160" cy="52" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="160" y="80" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">React</text>
+  <circle cx="160" cy="110" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="160" cy="110" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="160" cy="110" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="160" y="138" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Next.js</text>
+  <circle cx="160" cy="168" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="160" cy="168" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="160" cy="168" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="160" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">TypeScript</text>
+  <circle cx="160" cy="226" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="160" cy="226" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="160" cy="226" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="160" y="254" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Tailwind</text>
+  <circle cx="160" cy="284" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="160" cy="284" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="160" cy="284" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="160" y="312" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Redux</text>
+  <circle cx="160" cy="342" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="160" cy="342" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="160" cy="342" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="160" y="370" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Zod</text>
   <text x="320" y="18" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#b6a891" opacity="0.7" font-weight="bold" letter-spacing="2">BACKEND</text>
-  <circle cx="320" cy="43" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="320" cy="43" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="320" cy="43" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="320" y="71" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Node.js</text>
-  <circle cx="320" cy="86" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="320" cy="86" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="320" cy="86" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="320" y="114" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Express</text>
-  <circle cx="320" cy="130" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="320" cy="130" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="320" cy="130" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="320" y="158" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">GraphQL</text>
-  <circle cx="320" cy="173" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="320" cy="173" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="320" cy="173" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="320" y="201" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Prisma</text>
-  <circle cx="320" cy="216" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="320" cy="216" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="320" cy="216" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="320" y="244" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Stripe</text>
+  <circle cx="320" cy="81" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="320" cy="81" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="320" cy="81" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="320" y="109" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Node.js</text>
+  <circle cx="320" cy="139" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="320" cy="139" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="320" cy="139" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="320" y="167" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Express</text>
+  <circle cx="320" cy="197" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="320" cy="197" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="320" cy="197" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="320" y="225" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">GraphQL</text>
+  <circle cx="320" cy="255" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="320" cy="255" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="320" cy="255" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="320" y="283" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Prisma</text>
+  <circle cx="320" cy="313" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="320" cy="313" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="320" cy="313" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="320" y="341" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Stripe</text>
   <text x="480" y="18" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#b6a891" opacity="0.7" font-weight="bold" letter-spacing="2">DATA</text>
-  <circle cx="480" cy="43" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="480" cy="43" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="480" cy="43" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="480" y="71" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">PostgreSQL</text>
-  <circle cx="480" cy="86" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="480" cy="86" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="480" cy="86" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="480" y="114" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">MongoDB</text>
-  <circle cx="480" cy="130" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="480" cy="130" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="480" cy="130" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="480" y="158" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Redis</text>
-  <circle cx="480" cy="173" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="480" cy="173" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="480" cy="173" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="480" y="201" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Supabase</text>
-  <circle cx="480" cy="216" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="480" cy="216" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="480" cy="216" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="480" y="244" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Firebase</text>
+  <circle cx="480" cy="81" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="480" cy="81" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="480" cy="81" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="480" y="109" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">PostgreSQL</text>
+  <circle cx="480" cy="139" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="480" cy="139" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="480" cy="139" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="480" y="167" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">MongoDB</text>
+  <circle cx="480" cy="197" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="480" cy="197" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="480" cy="197" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="480" y="225" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Redis</text>
+  <circle cx="480" cy="255" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="480" cy="255" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="480" cy="255" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="480" y="283" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Supabase</text>
+  <circle cx="480" cy="313" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="480" cy="313" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="480" cy="313" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="480" y="341" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Firebase</text>
   <text x="640" y="18" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#b6a891" opacity="0.7" font-weight="bold" letter-spacing="2">DEVOPS</text>
-  <circle cx="640" cy="52" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="640" cy="52" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="640" cy="52" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="640" y="80" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Docker</text>
-  <circle cx="640" cy="104" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="640" cy="104" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="640" cy="104" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="640" y="132" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Kubernetes</text>
-  <circle cx="640" cy="156" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="640" cy="156" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="640" cy="156" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="640" y="184" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Vercel</text>
-  <circle cx="640" cy="208" r="22" fill="url(#nglow)" opacity="0.5"/>
-  <circle cx="640" cy="208" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
-  <circle cx="640" cy="208" r="5" fill="#b6a891" filter="url(#glow)"/>
-  <text x="640" y="236" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Git</text>
+  <circle cx="640" cy="110" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="640" cy="110" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="640" cy="110" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="640" y="138" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Docker</text>
+  <circle cx="640" cy="168" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="640" cy="168" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="640" cy="168" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="640" y="196" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Kubernetes</text>
+  <circle cx="640" cy="226" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="640" cy="226" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="640" cy="226" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="640" y="254" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Vercel</text>
+  <circle cx="640" cy="284" r="22" fill="url(#nglow)" opacity="0.5"/>
+  <circle cx="640" cy="284" r="14" fill="#151c25" stroke="#b6a891" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="640" cy="284" r="5" fill="#b6a891" filter="url(#glow)"/>
+  <text x="640" y="312" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#eceff4" opacity="0.9">Git</text>
 </svg>
