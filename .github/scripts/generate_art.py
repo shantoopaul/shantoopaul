@@ -53,6 +53,21 @@ def ensure_vendor():
                 time.sleep(2)
         else:
             raise SystemExit(f"could not fetch {f}")
+    # roomier neural map: fixed 58px node pitch, taller canvas, labels never overlap
+    nf = VENDOR / "core" / "neural_bezier_engine.py"
+    src = nf.read_text()
+    src = src.replace(
+        "    width, height = 800, 260",
+        "    width = 800\n"
+        "    max_n = max(len(v) for v in tech_stack.values())\n"
+        "    pitch, top = 58, 52\n"
+        "    height = top + (max_n - 1) * pitch + 46",
+    )
+    src = src.replace(
+        "        ys = [int(height * (j + 1) / (n + 1)) for j in range(n)]",
+        "        ys = [int(top + (max_n - n) * pitch / 2 + j * pitch) for j in range(n)]",
+    )
+    nf.write_text(src)
 
 def api(url, token):
     headers = {"User-Agent": "profile-art-bot", "Accept": "application/vnd.github+json"}
