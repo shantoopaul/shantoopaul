@@ -110,6 +110,42 @@ def wakatime_chart(token):
     except Exception:
         return wakatime_metrics._error_card(THEME, "WakaTime", "fetch failed - retries next run")
 
+def fetch_avatar():
+    """GitHub avatar (auto-syncs when you change your profile pic).
+    Optional override: commit a photo as .github/scripts/avatar.png."""
+    local = ROOT / "avatar.png"
+    if local.exists():
+        return local.read_bytes()
+    for i in range(3):
+        try:
+            img = urllib.request.urlopen(urllib.request.Request(
+                f"https://github.com/{USERNAME}.png?size=240",
+                headers={"User-Agent": "Mozilla/5.0"}), timeout=15).read()
+            if img[:8] == b"\x89PNG\r\n\x1a\n" or img[:2] == b"\xff\xd8":
+                return img
+        except Exception:
+            time.sleep(2)
+    return None
+
+def banner_with_avatar(svg, img):
+    if not img:
+        return svg
+    import base64
+    mime = "image/png" if img[:8] == b"\x89PNG\r\n\x1a\n" else "image/jpeg"
+    b64 = base64.b64encode(img).decode()
+    cx, cy, r = 710, 80, 52
+    inject = (
+        f'  <defs><clipPath id="avatar-clip"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath></defs>\n'
+        f'  <g class="subtitle">\n'
+        f'    <circle cx="{cx}" cy="{cy}" r="{r+14}" fill="url(#logo-glow)"/>\n'
+        f'    <image href="data:{mime};base64,{b64}" x="{cx-r}" y="{cy-r}" width="{2*r}" height="{2*r}"'
+        f' clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>\n'
+        f'    <circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="#b6a891" stroke-width="2" opacity="0.9"/>\n'
+        f'    <circle cx="{cx}" cy="{cy}" r="{r+5}" fill="none" stroke="#b6a891" stroke-width="0.75" opacity="0.35"/>\n'
+        f'  </g>\n</svg>'
+    )
+    return svg.replace("</svg>", inject)
+
 def main():
     ensure_vendor()
     sys.path.insert(0, str(VENDOR.parent))
@@ -118,7 +154,7 @@ def main():
     token = os.environ.get("GITHUB_TOKEN", "")
     wk    = os.environ.get("WAKATIME_API_KEY", "")
 
-    (ASSETS / "banner.svg").write_text(animated_banner.generate_banner(NAME, TAGLINE, THEME))
+    (ASSETS / "banner.svg").write_text(banner_with_avatar(animated_banner.generate_banner(NAME, TAGLINE, THEME), fetch_avatar()))
     (ASSETS / "terminal.svg").write_text(terminal_emulator.create_typing_svg(TERMINAL, THEME).replace(">terminal</text>", ">shanto@dhaka: ~</text>"))
     (ASSETS / "stack-map.svg").write_text(neural_bezier_engine.generate_map(STACK, THEME))
     (ASSETS / "marquee.svg").write_text(icon_marquee.build_marquee(MARQUEE, THEME, speed=35))
