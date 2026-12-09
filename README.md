@@ -17,7 +17,9 @@
   <img src="https://komarev.com/ghpvc/?username=shantoopaul&style=flat-square&color=b6a891&label=profile+views" alt="Profile views"/>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" alt="divider"/>
+</div>
 
 ### `$ whoami`
 
@@ -27,14 +29,13 @@
 
 **Full-Stack Developer | React, Next.js, Node.js | Building scalable web products & SaaS platforms**
 
-I write backends in Node.js, ship frontends in React & Next.js, and run the boring infra in between so the interesting parts stay interesting. Based in Dhaka 🇧🇩 — focused on systems that are clean, maintainable, and built to last.
+I write backends in Node.js, ship frontends in React & Next.js, and run the boring infra in between so the interesting parts stay interesting. Based in Dhaka, Bangladesh, focused on systems that are clean, maintainable, and built to last.
 
-- 🔭 Currently shipping **CourseMaster** — a full e-learning platform (React 19 + Redux Toolkit)
-- 🌱 Leveling up via **University of Helsinki** — Full Stack Open & DevOps with Docker
 - 👯 Open to collabs on TypeScript / Next.js / Node projects
-- ♟️ Off the clock: chess, books, music
 
----
+<div align="center">
+  <img src="assets/divider.svg" alt="divider"/>
+</div>
 
 ### 🧠 Tech Stack
 
@@ -52,7 +53,9 @@ I write backends in Node.js, ship frontends in React & Next.js, and run the bori
   <img src="assets/marquee.svg" width="100%" alt="Scrolling tech marquee"/>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" alt="divider"/>
+</div>
 
 ### 🚀 Featured Projects
 
@@ -64,7 +67,9 @@ I write backends in Node.js, ship frontends in React & Next.js, and run the bori
 | **Newz** | News aggregation platform — premium subscriptions via Stripe, admin dashboard with charts, JWT-protected routes. | React · Express · MongoDB · Firebase · Stripe · Framer Motion | [Live](https://newz-2025.web.app) · [Repo](https://github.com/shantoopaul/Newz-client-side) |
 | **Study Buddies** | Peer collaboration app — create, submit, and grade assignments with difficulty filters. | MERN · Firebase Auth · DaisyUI | [Live](https://studybuddies-2024.web.app) · [Repo](https://github.com/shantoopaul/study-buddies-client-side) |
 
----
+<div align="center">
+  <img src="assets/divider.svg" alt="divider"/>
+</div>
 
 ### 📊 GitHub Analytics
 
@@ -86,12 +91,18 @@ I write backends in Node.js, ship frontends in React & Next.js, and run the bori
   <img src="assets/snake.svg" width="100%" alt="Contribution snake"/>
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" alt="divider"/>
+</div>
 
 ### 🎓 Currently Leveling Up
 
 - 🏅 **Programming Hero** — Complete Web Development (graduated)
-- 📘 **University of Helsinki** — Full Stack Open · DevOps with Docker · Python MOOC (in progress)
+- 🏅 **Programming Hero** — Next Level AI-Driven Software Engineering Bootcamp
+
+<div align="center">
+  <img src="assets/divider.svg" alt="divider"/>
+</div>
 
 ### 📬 Let's Build Something
 

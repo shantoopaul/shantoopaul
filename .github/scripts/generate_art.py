@@ -4,8 +4,8 @@ Stdlib only. Runs inside GitHub Actions; outputs to assets/."""
 import os, sys, json, time, pathlib, urllib.request
 
 USERNAME = "shantoopaul"
-THEME    = "luxury-glass"          # luxury-glass | terminal-hacker | minimalist | cyberpunk
-PIN      = "fbc8b8f"               # GodProfile commit — pinned so upstream changes can't break this
+THEME    = "luxury-glass"
+PIN      = "fbc8b8f"
 ROOT     = pathlib.Path(__file__).resolve().parent
 VENDOR   = ROOT / "_vendor" / "godprofile"
 ASSETS   = ROOT.parent.parent / "assets"
@@ -53,7 +53,6 @@ def ensure_vendor():
                 time.sleep(2)
         else:
             raise SystemExit(f"could not fetch {f}")
-    # roomier neural map: fixed 58px node pitch, taller canvas, labels never overlap
     nf = VENDOR / "core" / "neural_bezier_engine.py"
     src = nf.read_text()
     src = src.replace(
@@ -87,6 +86,30 @@ def github_stats(token):
     return {"stars": stars, "commits": commits, "prs": prs, "issues": issues,
             "repos": user.get("public_repos", 0), "followers": user.get("followers", 0)}
 
+def wakatime_chart(token):
+    """Read stats with a personal OAuth token (wakatime.com/oauth).
+    Plugin API keys are write-only now -> HTTP 403 on stats reads."""
+    import urllib.error
+    from godprofile.core import wakatime_metrics
+    req = urllib.request.Request(
+        "https://wakatime.com/api/v1/users/current/stats/last_7_days",
+        headers={"Authorization": "Bearer " + token,
+                 "User-Agent": "Mozilla/5.0 (profile-art-bot)",
+                 "Accept": "application/json"},
+    )
+    try:
+        payload = json.loads(urllib.request.urlopen(req, timeout=20).read())
+        langs = {e["name"]: float(e["percent"])
+                 for e in (payload.get("data") or {}).get("languages", [])
+                 if e.get("percent") is not None}
+        if not langs:
+            return wakatime_metrics._error_card(THEME, "WakaTime", "no activity logged in the last 7 days")
+        return wakatime_metrics.render_wakatime_activity_chart(THEME, langs)
+    except urllib.error.HTTPError as e:
+        return wakatime_metrics._error_card(THEME, "WakaTime API Error", f"HTTP {e.code}")
+    except Exception:
+        return wakatime_metrics._error_card(THEME, "WakaTime", "fetch failed - retries next run")
+
 def main():
     ensure_vendor()
     sys.path.insert(0, str(VENDOR.parent))
@@ -101,7 +124,7 @@ def main():
     (ASSETS / "marquee.svg").write_text(icon_marquee.build_marquee(MARQUEE, THEME, speed=35))
     (ASSETS / "trophies.svg").write_text(github_trophies.generate_trophy_case(USERNAME, THEME, github_stats(token)))
     if wk:
-        (ASSETS / "wakatime.svg").write_text(wakatime_metrics.fetch_wakatime_stats(wk, THEME))
+        (ASSETS / "wakatime.svg").write_text(wakatime_chart(wk.strip()))
     else:
         (ASSETS / "wakatime.svg").write_text(wakatime_metrics._error_card(THEME, "WakaTime", "add WAKATIME_API_KEY secret to go live"))
     print("generated:", sorted(p.name for p in ASSETS.glob("*.svg")))
