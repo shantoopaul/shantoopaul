@@ -133,7 +133,7 @@ def banner_with_avatar(svg, img):
     import base64
     mime = "image/png" if img[:8] == b"\x89PNG\r\n\x1a\n" else "image/jpeg"
     b64 = base64.b64encode(img).decode()
-    cx, cy, r = 710, 80, 60
+    cx, cy, r = 710, 80, 65
     inject = (
         f'  <defs><clipPath id="avatar-clip"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath></defs>\n'
         f'  <g class="subtitle">\n'
