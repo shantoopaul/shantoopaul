@@ -9,25 +9,25 @@
   <text x="16" y="24" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#eceff4">WakaTime — Weekly Coding Activity</text>
   <line x1="16" y1="32" x2="384" y2="32" stroke="#b6a891" stroke-width="1" opacity="0.3"/>
   <rect x="100" y="44" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18"/>
-  <rect x="100" y="44" width="0" height="14" rx="4" fill="#b6a891" opacity="1.0"><animate attributeName="width" from="0" to="115" dur="0.8s" begin="0.1s" fill="freeze"/></rect>
+  <rect x="100" y="44" width="0" height="14" rx="4" fill="#b6a891" opacity="1.0"><animate attributeName="width" from="0" to="118" dur="0.8s" begin="0.1s" fill="freeze"/></rect>
   <text x="94" y="55" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">Markdown</text>
-  <text x="220" y="55" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">48.0%</text>
+  <text x="223" y="55" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">49.3%</text>
   <rect x="100" y="72" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18"/>
-  <rect x="100" y="72" width="0" height="14" rx="4" fill="#b6a891" opacity="0.78"><animate attributeName="width" from="0" to="47" dur="0.8s" begin="0.22s" fill="freeze"/></rect>
+  <rect x="100" y="72" width="0" height="14" rx="4" fill="#b6a891" opacity="0.78"><animate attributeName="width" from="0" to="49" dur="0.8s" begin="0.22s" fill="freeze"/></rect>
   <text x="94" y="83" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">TypeScript</text>
-  <text x="152" y="83" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">19.9%</text>
+  <text x="154" y="83" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">20.5%</text>
   <rect x="100" y="100" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18"/>
-  <rect x="100" y="100" width="0" height="14" rx="4" fill="#b6a891" opacity="0.58"><animate attributeName="width" from="0" to="29" dur="0.8s" begin="0.34s" fill="freeze"/></rect>
+  <rect x="100" y="100" width="0" height="14" rx="4" fill="#b6a891" opacity="0.58"><animate attributeName="width" from="0" to="30" dur="0.8s" begin="0.34s" fill="freeze"/></rect>
   <text x="94" y="111" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">JSON</text>
-  <text x="134" y="111" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">12.3%</text>
+  <text x="135" y="111" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">12.6%</text>
   <rect x="100" y="128" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18"/>
-  <rect x="100" y="128" width="0" height="14" rx="4" fill="#b6a891" opacity="0.42"><animate attributeName="width" from="0" to="17" dur="0.8s" begin="0.46s" fill="freeze"/></rect>
-  <text x="94" y="139" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">Other</text>
-  <text x="122" y="139" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">7.2%</text>
+  <rect x="100" y="128" width="0" height="14" rx="4" fill="#b6a891" opacity="0.42"><animate attributeName="width" from="0" to="16" dur="0.8s" begin="0.46s" fill="freeze"/></rect>
+  <text x="94" y="139" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">YAML</text>
+  <text x="121" y="139" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">7.0%</text>
   <rect x="100" y="156" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18"/>
-  <rect x="100" y="156" width="0" height="14" rx="4" fill="#b6a891" opacity="0.3"><animate attributeName="width" from="0" to="16" dur="0.8s" begin="0.58s" fill="freeze"/></rect>
-  <text x="94" y="167" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">YAML</text>
-  <text x="121" y="167" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">6.8%</text>
+  <rect x="100" y="156" width="0" height="14" rx="4" fill="#b6a891" opacity="0.3"><animate attributeName="width" from="0" to="11" dur="0.8s" begin="0.58s" fill="freeze"/></rect>
+  <text x="94" y="167" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">Other</text>
+  <text x="116" y="167" font-family="Consolas, monospace" font-size="9" fill="#b6a891" opacity="0.85">4.7%</text>
   <rect x="100" y="184" width="240" height="14" rx="4" fill="#2b303a" opacity="0.18"/>
   <rect x="100" y="184" width="0" height="14" rx="4" fill="#b6a891" opacity="0.22"><animate attributeName="width" from="0" to="7" dur="0.8s" begin="0.7s" fill="freeze"/></rect>
   <text x="94" y="195" font-family="Segoe UI, Inter, sans-serif" font-size="10" fill="#eceff4" text-anchor="end">Bash</text>
